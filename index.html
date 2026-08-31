@@ -4,7 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Portfolio of Dhwanil Desai — Electronics & Computer Engineering student, Battery Management Systems engineer at Orion Racing India.">
-<title>Dhwanil Desai — Battery Systems & Electronics Engineer</title><link rel="preconnect" href="https://fonts.googleapis.com">
+<title>Dhwanil Desai — Battery Systems & Electronics Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -19,7 +20,7 @@
     --text-faint: #6E8880;
     --cool: #3FD6C4;   /* balanced cell — cool teal */
     --warm: #E8A33D;   /* charging cell — amber */
-    --warn: #E86A4D;   /* alert — clay red, used sparingly */
+    --warn: #E86A4D;   /* alert — clay red */
     --radius: 3px;
   }
 
@@ -244,8 +245,6 @@
   }
   .status.live{ color: var(--cool); background: rgba(63,214,196,.1); border:1px solid rgba(63,214,196,.3); }
   .status.progress{ color: var(--warm); background: rgba(232,163,61,.1); border:1px solid rgba(232,163,61,.3); }
-  .card.placeholder{ border-style: dashed; }
-  .card.placeholder p.note{ color: var(--text-faint); font-style: italic; }
 
   /* ---------- Skills ---------- */
   .skill-groups{ display:grid; grid-template-columns: 1fr 1fr; gap: 40px; }
@@ -311,7 +310,7 @@
     <div class="hero-inner">
       <h1>Dhwanil Desai</h1>
       <div class="hero-photo">
-        <img src="images/profile.jpg" alt="Dhwanil Desai" loading="lazy"
+        <img src="profile.jpg" alt="Dhwanil Desai" loading="lazy"
              onload="markClickable(this)" onerror="handleCardImgError(this,'Add profile photo')">
       </div>
     </div>
@@ -321,7 +320,7 @@
     <div class="sec-head"><span class="sec-tag mono">// 00</span><h2>Profile</h2></div>
     <div class="summary reveal">
       <p><strong>Hands-on engineer who moves between hardware and data.</strong> Over the past two years I've contributed end-to-end to Orion Racing India's first cylindrical-cell battery pack — from PCB design through manufacturing to 500+ km of on-track validation — while also training machine-learning models on real purchase data during an internship, and shipping independent hardware and software projects.</p>
-      <p>What draws me to Ather Energy specifically is the overlap: two-wheeler EVs live and die by the discipline of their BMS, and that's exactly the layer I've spent the last two years building — cell monitoring, passive balancing, isolated communication, and the high-voltage harnessing that keeps a pack safe under real load and on a real racetrack.</p>
+      <p>What draws me to high-performance electric vehicle engineering is the discipline: two-wheeler and racing EVs live and die by their BMS. That is exactly the layer I've spent the last two years building — cell monitoring, passive balancing, isolated communication, and high-voltage harnessing that keeps a pack safe under real track loads.</p>
     </div>
   </section>
 
@@ -362,27 +361,32 @@
   </section>
 
   <section id="gallery">
-    <div class="sec-head"><span class="sec-tag mono">// 02</span><h2>In the Garage</h2></div>
+    <div class="sec-head"><span class="sec-tag mono">// 02</span><h2>In the Garage &amp; On Track</h2></div>
     <div class="gallery">
-      <div class="shot reveal" data-caption="Athena — Orion Racing India FS car">
-        <img src="images/fs-car.jpg" alt="Athena — Orion Racing India Formula Student electric race car" loading="lazy"
+      <div class="shot reveal" data-caption="Athena — Orion Racing India FS car on track">
+        <img src="fs-car.jpg" alt="Athena — Orion Racing India Formula Student electric race car on track" loading="lazy"
              onload="markClickable(this)" onerror="handleImgError(this)">
-        <div class="shot-cap">Athena — the FS race car</div>
+        <div class="shot-cap">Athena — FS race car</div>
       </div>
-      <div class="shot reveal" data-caption="Cylindrical-cell battery pack — assembled">
-        <img src="images/battery-pack.jpg" alt="Assembled cylindrical-cell BMS battery pack" loading="lazy"
+      <div class="shot reveal" data-caption="Dynamic Track Testing — FS Car #16">
+        <img src="20260816_09-46-04_0864_grobe.jpg" alt="Dynamic Track Testing Formula Student Car 16" loading="lazy"
              onload="markClickable(this)" onerror="handleImgError(this)">
-        <div class="shot-cap">Battery pack — assembled</div>
+        <div class="shot-cap">Dynamic Track Testing — #16</div>
       </div>
-      <div class="shot reveal" data-caption="Stack Monitoring slave board — LTC6813">
-        <img src="images/slave-board.jpg" alt="BMS Stack Monitoring slave board with LTC6813 cell monitoring IC" loading="lazy"
+      <div class="shot reveal" data-caption="Orion Racing India — High-Voltage Electrical Team">
+        <img src="55068338692_fb4cc81c64.jpg" alt="Orion Racing India Electrical Team with Accumulator" loading="lazy"
              onload="markClickable(this)" onerror="handleImgError(this)">
-        <div class="shot-cap">Stack Monitoring board — LTC6813</div>
+        <div class="shot-cap">Electrical Team &amp; Accumulator</div>
       </div>
-      <div class="shot reveal" data-caption="HV/LV harness — wiring detail">
-        <img src="images/pack-detail.jpg" alt="Battery pack HV/LV harness wiring detail" loading="lazy"
+      <div class="shot reveal" data-caption="Accumulator High-Voltage System Check">
+        <img src="55069428488_05ae97d9c7.jpg" alt="High Voltage Accumulator inspection and safety check" loading="lazy"
              onload="markClickable(this)" onerror="handleImgError(this)">
-        <div class="shot-cap">HV/LV harness — detail</div>
+        <div class="shot-cap">HV Accumulator System Check</div>
+      </div>
+      <div class="shot reveal" data-caption="Business Plan Presentation — FS International Event">
+        <img src="IMG_0089.jpg.jpg" alt="Dhwanil Desai presenting Business Plan Pitch" loading="lazy"
+             onload="markClickable(this)" onerror="handleImgError(this)">
+        <div class="shot-cap">Business Plan Presentation</div>
       </div>
     </div>
   </section>
@@ -398,6 +402,7 @@
           <span class="tag">LTC6813</span><span class="tag">isoSPI</span><span class="tag">Passive balancing</span><span class="tag">HV isolation</span>
         </div>
       </div>
+
       <div class="card reveal">
         <div class="card-head"><h3>Battery Stack Monitor Tester</h3><span class="status live">Validated</span></div>
         <p>Dedicated validation board for the LTC6813-based Stack Monitoring Board, enabling systematic hardware-level testing before battery-pack integration.</p>
@@ -406,6 +411,7 @@
           <span class="tag">LTC6813</span><span class="tag">Hardware validation</span><span class="tag">Test fixtures</span>
         </div>
       </div>
+
       <div class="card reveal">
         <div class="card-head"><h3>Wireless Water Leak Detection &amp; Alert System</h3><span class="status live">Complete</span></div>
         <p>Compact PCB-based leak detector using an <b>ATtiny85</b>, conductive sensing pads, and voltage-based water detection.</p>
@@ -473,7 +479,7 @@
   <div class="wrap">
     <div>
       <span class="sec-tag mono">// 06 — CONTACT</span>
-      <h2 style="margin-top:14px;">Let's talk about building Ather's next pack.</h2>
+      <h2 style="margin-top:14px;">Let's talk about building advanced EV battery architecture.</h2>
     </div>
     <div class="cta">
       <a href="mailto:dhwanildesai12@gmail.com">dhwanildesai12@gmail.com →</a>
@@ -485,13 +491,15 @@
 </footer>
 
 <script>
+  let lastFocusedElement = null;
+
   function handleImgError(img){
     const shot = img.parentElement;
     if(shot.classList.contains('empty')) return;
     shot.classList.add('empty');
     img.remove();
-    const label = shot.querySelector('.shot-cap').textContent;
-    shot.innerHTML = '<span class="plus">+</span><span>' + label + '<br>place file in /images</span>';
+    const label = shot.querySelector('.shot-cap') ? shot.querySelector('.shot-cap').textContent : 'Image';
+    shot.innerHTML = '<span class="plus">+</span><span>' + label + '<br>image load error</span>';
   }
 
   function handleCardImgError(img, label){
@@ -499,10 +507,9 @@
     if(shot.dataset.filled === 'false') return;
     shot.dataset.filled = 'false';
     img.remove();
-    shot.innerHTML = '<span class="plus">+</span><span>' + label + '<br>place file in /images</span>';
+    shot.innerHTML = '<span class="plus">+</span><span>' + label + '</span>';
   }
 
-  // Mark a loaded image's container as clickable/expandable and wire up the lightbox
   function markClickable(img){
     const container = img.parentElement;
     container.classList.add('clickable');
@@ -511,30 +518,36 @@
     container.setAttribute('aria-label', 'View larger image: ' + (img.alt || ''));
     const caption = container.querySelector('.shot-cap');
     const label = container.dataset.caption || (caption ? caption.textContent : (img.alt || ''));
-    const open = () => openLightbox(img.src, img.alt, label);
+    const open = () => openLightbox(img.src, img.alt, label, container);
     container.addEventListener('click', open);
     container.addEventListener('keydown', (e) => {
       if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); open(); }
     });
   }
 
-  function openLightbox(src, alt, caption){
+  function openLightbox(src, alt, caption, triggerEl){
+    lastFocusedElement = triggerEl || document.activeElement;
     const lb = document.getElementById('lightbox');
     const img = document.getElementById('lightboxImg');
     const cap = document.getElementById('lightboxCap');
+    const closeBtn = document.getElementById('lightboxClose');
+    
     img.src = src;
     img.alt = alt || '';
     cap.textContent = caption || '';
     lb.classList.add('open');
     lb.setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
+    closeBtn.focus();
   }
 
   function closeLightbox(){
     const lb = document.getElementById('lightbox');
+    if (!lb.classList.contains('open')) return;
     lb.classList.remove('open');
     lb.setAttribute('aria-hidden', 'true');
     document.body.style.overflow = '';
+    if (lastFocusedElement) lastFocusedElement.focus();
   }
 
   document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
@@ -575,13 +588,13 @@
     function onScroll(){
       const scrollY = window.scrollY;
       const docH = document.documentElement.scrollHeight - window.innerHeight;
-      const pct = Math.min(100, (scrollY/docH)*100);
+      const pct = docH > 0 ? Math.min(100, (scrollY/docH)*100) : 0;
       fill.style.height = pct + '%';
 
       let activeIdx = 0;
       sections.forEach((s,i)=>{
         const el = document.getElementById(s.id);
-        if(el.getBoundingClientRect().top < window.innerHeight*0.5) activeIdx = i;
+        if(el && el.getBoundingClientRect().top < window.innerHeight*0.5) activeIdx = i;
       });
       nodes.forEach((n,i)=> n.classList.toggle('active', i===activeIdx));
     }
